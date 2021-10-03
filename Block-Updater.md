@@ -6,4 +6,4 @@ Send block updates to one or more blocks
 
 `/update <pos>` Updates the block at the specified coordinates
 
-`/update <start> <end> [<block>]` Updates every block within the perpendicular area between start and end. If `block` is specified then only that type of block gets updated.
+`/update <start> <end> [<block>]` Updates every block within the rectangular cuboid area between start and end. If `block` is specified then only that type of block gets updated
