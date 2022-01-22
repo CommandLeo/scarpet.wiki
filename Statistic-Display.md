@@ -1,7 +1,7 @@
 ## Info
 An app to easily display statistics on the scoreboard.
 ## How to install
-Make sure you have **a recent Carpet Mod version installed (1.4.45 or higher)** before installing.
+Make sure you have **a recent Carpet Mod version installed (1.4.44 or higher)** before installing.
 * `/carpet scriptsAppStore CommandLeo/scarpet/contents`: this will tell Carpet where to find the script. 
 * `/script download stat.sc`: this will download the script. It **will give you an error** (`Error when handling of setting up... for custom type misc_stat`) but it's nothing to worry about.
 * `/script load stat`: this will reload the script.
