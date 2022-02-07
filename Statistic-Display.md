@@ -1,9 +1,10 @@
 ## Info
-An app to easily display statistics on the scoreboard.
+An app to easily display statistics on the scoreboard. No setup required. Includes digs (even for offline players), bedrock removed by hand, cumulative stats and much more.  
+Everything while using only one scoreboard objective!
 ## How to install
 Make sure you have **a recent Carpet Mod version installed (1.4.44 or higher)** before installing.
 * `/carpet scriptsAppStore CommandLeo/scarpet/contents/programs`: this will tell Carpet where to find the script. 
-* `/script download stat.sc`: this will download the script. It **should give you an error** (`Error when handling of setting up... for custom type misc_stat`) but it's nothing to worry about.
+* `/script download stat.sc`: this will download the script. It **should give you an error** (`Error when handling of setting up [...] for custom type misc_stat`) but it's nothing to worry about.
 * `/script load stat`: this will reload the script to make the error go away.
 
 ## Commands
