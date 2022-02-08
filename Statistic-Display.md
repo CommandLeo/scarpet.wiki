@@ -7,6 +7,8 @@ Make sure you have **a recent Carpet Mod version installed (1.4.44 or higher)** 
 * `/script download stat.sc`: this will download the script. It **should give you an error** (`Error when handling of setting up [...] for custom type misc_stat`) but it's nothing to worry about.
 * `/script load stat`: this will reload the script to make the error go away.
 
+If you had an older version of the app installed then you might have to restart the server.
+
 ## Commands
 `/stat mined <block>` - Amount of \<block> mined  
 `/stat used <item>` - Amount of \<item> used or placed  
