@@ -1,5 +1,5 @@
 ## Info
-An app to easily display statistics on the scoreboard. No setup required. Includes digs (even for offline players), bedrock removed by hand, cumulative stats and much more.  
+An app to easily display statistics on the scoreboard. No manual setup required. Includes digs (even for offline players), bedrock removed by hand, cumulative stats and much more.  
 Everything while using only one scoreboard objective!
 ## How to install
 Make sure you have **a recent Carpet Mod version installed (1.4.44 or higher)** before installing.
@@ -9,7 +9,7 @@ Make sure you have **a recent Carpet Mod version installed (1.4.44 or higher)** 
 
 If you had an older version of the app installed then you might have to restart the server.
 
-## Commands
+## Commands 
 `/stat mined <block>` - Amount of \<block> mined  
 `/stat used <item>` - Amount of \<item> used or placed  
 `/stat crafted <item>` - Amount of \<item> crafted  
