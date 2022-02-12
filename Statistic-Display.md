@@ -26,11 +26,11 @@ If you had an older version of the app installed then you might have to run `/re
 `/stat print <category> <entry> [<player>]` - Prints the value of a stat of a player  
 `/stat hide` - Hides the scoreboard  
 `/stat show` - Shows the scoreboard   
-`/stat bots (on|off|toggle)` - A shortcut for /stat settings bots_included   
-`/stat settings bots_included (on|off|toggle)` - Includes or excludes bots in the scoreboard  
+`/stat bots [on|off|toggle]` - A shortcut for /stat settings bots_included   
+`/stat settings bots_included [on|off|toggle]` - Includes or excludes bots in the scoreboard  
 `/stat settings default_dig <dig>` - Sets the default dig type   
-`/stat settings offline_digs (on|off|toggle)` - Includes or excludes digs of offline whitelisted players in the scoreboard  
-`/stat settings dig_display (on|off|toggle)` - Shows or hides digs in the player list footer  
+`/stat settings offline_digs [on|off|toggle]` - Includes or excludes digs of offline whitelisted players in the scoreboard  
+`/stat settings dig_display [on|off|toggle]` - Shows or hides digs in the player list footer  
 `/stat settings dig_display_color <hex_color>` - Changes the color of digs display for yourself (leave empty to reset)  
 `/stat settings stat_color <hex_color>` - Changes the color of the scoreboard name for everyone (leave empty to reset)  
 `/stat settings combined_stats list` - Lists combined statistics   
