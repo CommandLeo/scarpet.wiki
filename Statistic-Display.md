@@ -55,8 +55,9 @@ If you had an older version of the app installed then you might have to run `/re
 * Added `extra` statistics: `ping`, `air`, `health`, `hunger`, `saturation`, `xp_level`, `bedrock_removed` (`/stat bedrock_removed` is now just a shortcut).
 * Added `combined` statistics: cumulative statistics defined by the user with `/stat settings combined_stat`.
 * Added `/stat print` to print to chat the value of a stat of yours or of another player (even offline in the case of digs).
-* Added carousels, highly configurable statistic slideshows: iterate through a list of stats over a certain time period.
+* Added **carousels**, highly configurable statistic slideshows: iterate through a list of stats over a certain time period.
 * It's now possible to control certain aspects of the script with `/stat settings`, e.g. stat scoreboard color, dig display visibility/color, default dig type...
+* Playtime statistics now update in real time: `play_one_minute` (only for 1.16), `play_time` (1.17+), `total_world_time` (1.17+), `time_since_death`, `time_since_rest`.
 * Renamed `custom` statistics to `misc` statistics.
 * The displayed statistic now gets restored if the script is reloaded.
 * Improved the help menu and moved it to `/stat help`.
