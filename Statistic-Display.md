@@ -51,7 +51,7 @@ If you had an older version of the app installed then you might have to run `/re
 * Cross version compatibility: the app works in 1.16, 1.17 and 1.18.
 * Added new dig types. The available ones currently are: `combined_blocks` (default; sum of all blocks mined), `total` (sum of all tool uses) and types for each kind of tool (`pick`, `pickshovel`, `shovel`, `axe`, `hoe`). Unlike `total`, `combined_blocks` counts blocks you destroyed by hand and can't be cheated by punching entities with a tool. The default dig type can be changed with `/stat settings default_dig`.
 * Statistics for whitelisted offline players are now available for all dig categories (can be disabled with `/stat settings offline_digs`).
-* A convenient dig display is now visible in the tablist (it won't interfere with carpet mod loggers). It can be customized/disabled with `/stat settings dig_display` and `/stat settings dig_display_color`. ⬛ = `combined_blocks`; ⚒ = `total`; ⛏ = `pick`
+* A convenient dig display is now visible in the tablist (it won't interfere with carpet mod loggers). It can be customized/disabled with `/stat settings dig_display` and `/stat settings dig_display_color`. ⬛ = `combined_blocks`; ⚒ = `total`; ⛏ = `pick`.
 * Added `extra` statistics: `ping`, `air`, `health`, `hunger`, `saturation`, `xp_level`, `bedrock_removed` (`/stat bedrock_removed` is now just a shortcut).
 * Added `combined` statistics: cumulative statistics defined by the user with `/stat settings combined_stat`.
 * Added `/stat print` to print to chat the value of a stat of yours or of another player (even offline in the case of digs).
@@ -60,6 +60,7 @@ If you had an older version of the app installed then you might have to run `/re
 * Playtime statistics now update in real time: `play_one_minute` (only for 1.16), `play_time` (1.17+), `total_world_time` (1.17+), `time_since_death`, `time_since_rest`.
 * Renamed `custom` statistics to `misc` statistics.
 * The displayed statistic now gets restored if the script is reloaded.
+* Statistic changes are now logged to console.
 * Improved the help menu and moved it to `/stat help`.
 * Display names are now stored externally and are dynamically downloaded when you download the app from the appstore.
 * Added a `bedrock_removed` scoreboard objective: this is completely unused in the app, but it may be useful when you have to fetch this statistic externally.
