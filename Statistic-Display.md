@@ -47,8 +47,8 @@ If you had an older version of the app installed then you might have to run `/re
 ## Changelog
 
 ### V2
-* Completely rewrote almost everything from scratch in order to improve performance and eliminate bugs.
-* Cross version compatibility: the app works in 1.16, 1.17 and 1.18.
+* Completely rewrote almost all the code from scratch in order to improve performance and eliminate bugs.
+* Cross-version compatibility: the app works in 1.16, 1.17 and 1.18.
 * Added new dig types. The available ones currently are: `combined_blocks` (default; sum of all blocks mined), `total` (sum of all tool uses) and types for each kind of tool (`pick`, `pickshovel`, `shovel`, `axe`, `hoe`). Unlike `total`, `combined_blocks` counts blocks you destroyed by hand and can't be cheated by punching entities with a tool. The default dig type can be changed with `/stat settings default_dig`.
 * Statistics for whitelisted offline players are now available for all dig categories (can be disabled with `/stat settings offline_digs`).
 * A convenient dig display is now visible in the tablist (it won't interfere with carpet mod loggers). It can be customized/disabled with `/stat settings dig_display` and `/stat settings dig_display_color`. ⬛ = `combined_blocks`; ⚒ = `total`; ⛏ = `pick`.
