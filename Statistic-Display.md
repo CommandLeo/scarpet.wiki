@@ -48,6 +48,11 @@ If you had an older version of the app installed then you might have to run `/re
 
 ## Changelog
 
+### V2.1
+* Added a setting to toggle the total
+* Made the dig display hidden by default
+* Made the dig count in the player list not show up if there's already another objective displayed in that slot
+
 ### V2
 * Completely rewrote almost all the code from scratch in order to improve performance and eliminate bugs.
 * Cross-version compatibility: the app works in 1.16, 1.17 and 1.18.
