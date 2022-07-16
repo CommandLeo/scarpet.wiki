@@ -49,6 +49,10 @@ If you had an older version of the app installed then you might have to run `/re
 
 ## Changelog
 
+### V2.2
+* Improved hex color handling
+* Cleaned up code
+
 ### V2.1
 * Added a setting to toggle the total
 * Made the dig display hidden by default
