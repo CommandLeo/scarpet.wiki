@@ -13,50 +13,83 @@ If you had an older version of the app installed then you might have to run `/re
 
 ## Commands 
 `/stat mined <block>` - Amount of \<block> mined  
+
 `/stat used <item>` - Amount of \<item> used or placed  
+
 `/stat crafted <item>` - Amount of \<item> crafted  
+
 `/stat dropped <item>` - Amount of \<item> dropped  
+
 `/stat picked_up <item>` - Amount of \<item> picked up  
+
 `/stat broken <item>` - Amount of \<item> broken  
+
 `/stat killed <entity>` - Amount of \<entity> killed  
+
 `/stat killed_by <entity>` - Amount of times \<entity> killed you  
+
 `/stat misc <misc_stat>` - Misc statistics, e.g. play_time, deaths, mob_kills, aviate_one_cm  
+
 `/stat extra <extra_stat>` - Extra statistics that are not normally in the game, e.g. xp_level, ping, health, hunger  
+
 `/stat bedrock_removed` - Amount of bedrock removed by hand using pistons and tnt  
+
 `/stat digs <dig>` - Amount of digs (combined_blocks by default)  
+
 `/stat combined <combined_stat>` - Multiple statistics combined together  
+
 `/stat print <category> <entry> [<player>]` - Prints the value of a stat of a player  
+
 `/stat hide` - Hides the scoreboard  
+
 `/stat show` - Shows the scoreboard   
+
 `/stat bots [on|off|toggle]` - A shortcut for /stat settings bots_included   
+
 `/stat settings bots_included [on|off|toggle]` - Includes or excludes bots in the scoreboard  
+
 `/stat settings default_dig <dig>` - Sets the default dig type   
+
 `/stat settings offline_digs [on|off|toggle]` - Includes or excludes digs of offline whitelisted players in the scoreboard  
+
 `/stat settings total [on|off|toggle]` - Enables or disables the total in the scoreboard  
+
 `/stat settings dig_display [on|off|toggle]` - Shows or hides digs in the player list footer  
+
 `/stat settings dig_display_color <hex_color>` - Changes the color of digs display for yourself (leave empty to reset)  
+
 `/stat settings stat_color <hex_color>` - Changes the color of the scoreboard name for everyone (leave empty to reset)  
+
 `/stat settings combined_stats list` - Lists combined statistics   
+
 `/stat settings combined_stats info <combined_stat>` - Prints the entries of a combined statistic   
+
 `/stat settings combined_stats create <name> <display_name> <category> <entries>` - Creates a combined statistic  
+
 `/stat settings combined_stats delete <combined_stat>` - Deletes a combined statistic  
+
 `/stat carousel start` - Starts a carousel of statistics  
+
 `/stat carousel stop` - Stops the carousel  
+
 `/stat carousel interval [<seconds>]` - Gets or sets the interval of the carousel  
+
 `/stat carousel list` - Lists carousel entries  
+
 `/stat carousel add <category> <entry>` - Adds an entry to the carousel  
+
 `/stat carousel remove <index>` - Removes an entry from the carousel
 
 ## Changelog
 
 ### V2.2
-* Improved hex color handling
-* Cleaned up code
+* Improved hex color handling.
+* Cleaned up code.
 
 ### V2.1
-* Added a setting to toggle the total
-* Made the dig display hidden by default
-* Made the dig count in the player list not show up if there's already another objective displayed in that slot
+* Added a setting to toggle the total.
+* Made the dig display hidden by default.
+* Made the dig count in the player list not show up if there's already another objective displayed in that slot.
 
 ### V2
 * Completely rewrote almost all the code from scratch in order to improve performance and eliminate bugs.
