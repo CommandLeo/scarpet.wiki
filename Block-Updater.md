@@ -1,5 +1,5 @@
 ## Info
-A command to update a block or an area of blocks by ticking them.
+A command to update a block or an area of blocks.
 
 ## How to install
 Run the following commands in-game:
