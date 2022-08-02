@@ -82,6 +82,11 @@ If you had an older version of the app installed then you might have to run `/re
 
 ## Changelog
 
+### V2.3
+* Improved the combined stat system
+* Added the ability to create combined stats from block tags and item tags
+* Removed the default combined stats
+
 ### V2.2
 * Improved hex color handling.
 * Cleaned up code.
