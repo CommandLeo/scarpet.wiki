@@ -1,5 +1,5 @@
 ## Info
-A command to update a block or an area of blocks.
+A script that adds a command to send block updates to a block or to an area of blocks.
 
 ## How to install
 Run the following commands in-game:
