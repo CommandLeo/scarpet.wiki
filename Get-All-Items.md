@@ -1,5 +1,5 @@
 ## Info
-A script to get all (survivable-obtainable) items in the game inside shulker boxes. If using the mode with only survival obtainables, a few "junk" items (filled maps, written books and uncraftable tipped arrows) will be excluded.
+A script to get all items in the game inside shulker boxes. If using the `main_storage` mode, a few "junk" items (filled maps, written books, tipped arrows, firework stars, firework rockets and bee nests) and shulker boxes will be excluded from the survival obtainable items, while firework rockets with flight duration 1, 2 and 3 will be added.
 
 ## How to install
 Run the following commands in-game:
@@ -7,5 +7,5 @@ Run the following commands in-game:
 * `/script download getallitems.sc`
 
 ## Commands
-`/getallitems <category> [<stackability>]` - `<category>` is either `all` or `survival_obtainables`; `<stackability>` can be `all`, `stackables`, `64_stackables`, `16_stackables` or `unstackables`.  
-Using the command with no arguments is equivalent to running `/getallitems survival_obtainables stackables`
+`/getallitems <obtainability> [<stackability>]` - `<obtainability>` can be `everything`, `survival_obtainables` or `main_storage`; `<stackability>` can be `stackables`, `64_stackables`, `16_stackables` or `unstackables`.  
+Using the command with no arguments is equivalent to running `/getallitems main_storage stackables`
