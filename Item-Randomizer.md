@@ -17,7 +17,7 @@ Run the following commands in-game:
 
 `/randomizer create <name> all_items <obtainability> [<stackability>]` - Creates a table from "all items", being able to select only survival obtainables if you have the [Get All Items](https://github.com/CommandLeo/scarpet/wiki/Get-All-Items) script installed  
 
-`/randomizer create <name> item_list <item_list>` - Creates a table from a [StorageTechX[(https://github.com/CommandLeo/scarpet/wiki/StorageTechX) item list  
+`/randomizer create <name> item_list <item_list>` - Creates a table from a [StorageTechX](https://github.com/CommandLeo/scarpet/wiki/StorageTechX) item list  
 
 `/randomizer delete <table>` - Deletes a table  
 
@@ -45,17 +45,8 @@ Run the following commands in-game:
 
 `/randomizer edit <table> remove table <table>` - Remove from a table the items contained in another table  
 
+`/randomizer edit <table> remove index <index>` - Removes the item at the specified index from the table  
 
 `/randomizer insert <mode> <table> [<from_pos>] [<to_pos>]` - Inserts the table in the container you are looking at or at the specified coords  
 
-
-## Changelog
-
-### V2
-* Revamped the codebase.
-* Added the `/randomizer edit` subcommand to edit the contents of a table.
-* Added the `/randomizer clone` subcommand to create a new table identical to an existing one.
-* Added the `/randomizer view` subcommand to view the contents of a table in a GUI.
-* Added a confirmation prompt to `/randomizer delete`.
-* Implemented NBT tag support to table reading and table creation from a container.
-* Improved block to item conversion when creating a table from an area.
+`/randomizer give <container> <mode> <table>` - Gives a randomly filled container
