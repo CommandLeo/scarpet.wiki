@@ -38,6 +38,7 @@ Available settings:
 * `replace_blocks` - Whether to replace non-air blocks when placing blocks
 * `minimal_filling` - Whether to fill the first slot of standard item filters with only a single filter item regardless
 * `prefer_unstackables` - Whether to use unstackable dummy items instead of full stacks of stackable dummy items
+* `encoder_chest_max_filling` - Whether to use normal items instead of dummy items to adjust the signal strength of encoder chests, if needed to fit more item types
 
 `/stx item_list`  
 A command to manage item lists.
