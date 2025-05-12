@@ -59,7 +59,12 @@ A command to setup item filters with different items.
 * `/stx item_filter <item_filter> give [items <items> | item_list <item_list> | item_layout <item_layout>]` - Gives a special item that places a row of item filters when used
 * `/stx item_filter <item_filter> view [<item>]` - Shows a preview of the specified item filter
 
-Available item filters: `ss3`, `ssi_ss2`, `overstacking` (if you are in 1.20.4- or if stackable shulker boxes are enabled), `box_sorter`, `stack_separation`.
+Available item filters:
+- `ss<x>`, where `<x>` is the target signal strength (e.g. ss2, ss3, ss4, ..., ss15)
+- `ssi_ss<x>`, where `<x>` is the target signal strength (e.g. ssi_ss2, ssi_ss4, ..., ssi_ss12)
+- `overstacking` (if you are in 1.20.4- or if stackable shulker boxes are enabled)
+- `box_sorter`
+- `stack_separation`.
 
 ***
 
@@ -98,6 +103,7 @@ A command to place a row of item frames with items inside.
 `/stx encoder_chest`  
 A command to setup encoder chest from multiple lists of items. Encoder chests are chests whose signal strength goes down by 1 if any item inside gets removed.
 * `/stx encoder_chest <target_signal_strength> fill <from_pos> <to_pos> <item_lists>` - Turns a row of chests into encoder chests.
+* `/stx encoder_chest <target_signal_strength> fix [<from_pos>] [<to_pos>]` - Fixes one or more encoder chests, ensuring that each item type is only present once and that the amount of dummy items is correct.
 * `/stx encoder_chest <target_signal_strength> give <item_lists>` - Gives a special item that places a row of encoder chests when used.
 
 ***
@@ -118,6 +124,12 @@ Available modes: `full_boxes`, `single_item_boxes`, `single_stack_boxes`, `singl
 `/stx bundle`  
 A command to get a bundle filled with items.
 * `/stx bundle [items <items> | item_list <item_list> | item_layout <item_layout>]`
+
+***
+
+`/stx missing_items`
+A command to compare one or more item lists / item layout to an item list to find out what items are missing. Useful for when you're designing an item layout.
+* `/stx missing_items <target_item_list> [item_lists <item_lists> | item_layouts <item_layouts>]
 
 ***
 
