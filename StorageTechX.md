@@ -89,8 +89,7 @@ A command to quickly fill one or multiple containers with a single item type.
 ***
 
 `/stx empty`  
-Empties containers in an area.
-* `/stx empty [<from_pos>] [<to_pos>]`
+* `/stx empty [<from_pos>] [<to_pos>] [<block>]` - Empties containers in an area, with the option to empty only a certain kind of blocks.
 
 ***
 
