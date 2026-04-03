@@ -91,7 +91,14 @@ Wuickly fills one or more containers with a single item type.
 ***
 
 `/stx empty`  
-* `/stx empty [<from_pos>] [<to_pos>] [<block>]` - Empties containers in an area, with the option to empty only a certain kind of blocks.
+* `/stx empty [<from_pos>] [<to_pos>] [<block>]` - Empties containers in an area, with the option to do so only to certain kinds of blocks.
+
+***
+
+***
+
+`/stx remove_item`  
+* `/stx remove_item <item> [<from_pos>] [<to_pos>] [<block>]` - Removes a specific item from containers in an area, with the option to do so only to certain kinds of blocks.
 
 ***
 
