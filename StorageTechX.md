@@ -82,7 +82,7 @@ Available container types: all shulker boxes, barrels, chests, _double chests_, 
 ***
 
 `/stx quick_fill`  
-Wuickly fills one or more containers with a single item type.
+Quickly fills one or more containers with a single item type.
 * `/stx quick_fill <container_mode> <item> [<from_pos>] [<to_pos>]` - Fills containers with one of the modes from the `/stx container` command
 * `/stx quick_fill item_filter <item_filter> <item> [<from_pos>] [<to_pos>]` - Fills hoppers with one of the item filters from the `/stx item_filter` command
 * `/stx quick_fill empty_boxes [<from_pos>] [<to_pos>]` - Fills containers with empty shulker boxes
