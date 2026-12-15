@@ -6,8 +6,8 @@ Everything while using only one scoreboard objective!
 Installing the app is very easy, you just have to run a few commands in Minecraft.
 Make sure you have **a recent Carpet Mod version installed (1.4.44 or higher)**.
 * `/carpet scriptsAppStore CommandLeo/scarpet/contents/programs`: this will tell Carpet where to find the script. 
-* `/script download stat.sc`: this will download the script. It **should give you an error** (`Error when handling of setting up [...] for custom type misc_stat`) but it's nothing to worry about.
-* `/script load stat`: this will reload the script to make the error go away.
+* `/script download stat.sc`: this will download the script.
+* `/script load stat`: this will reload the script.
 
 If you had an older version of the app installed then you might have to run `/reload` or, if it doesn't work, to restart the server.
 
